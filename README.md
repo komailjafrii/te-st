@@ -1,0 +1,2 @@
+# te-st
+setting git
